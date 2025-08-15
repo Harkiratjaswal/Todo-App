@@ -1,0 +1,137 @@
+/* Global Styles */
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6f8;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px;
+    gap: 40px;
+    color: #2d3436;
+}
+
+/* Headings */
+h1 {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Left Section */
+.left {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    width: 350px;
+}
+
+.upper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.upper img {
+    height: 50px;
+    width: 50px;
+    border-radius: 8px;
+}
+
+/* Input Field */
+#input {
+    width: 100%;
+    height: 40px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 0 12px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+#input:focus {
+    border-color: #0077b6;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #0077b6;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #005f86;
+}
+
+/* Right Section */
+.right {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    min-width: 400px;
+    max-height: 650px;
+    overflow-y: auto;
+}
+
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+ul li {
+    position: relative;
+    background-color: #f9fafb;
+    padding: 12px 45px 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    transition: background-color 0.2s ease;
+}
+
+ul li:hover {
+    background-color: #eef3f7;
+}
+
+/* Icons */
+.pencil, .tick, .cross {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+    transition: color 0.3s ease;
+}
+
+.pencil { right: 75px; }
+.tick { right: 45px; }
+.cross { right: 15px; }
+
+.pencil:hover, .tick:hover, .cross:hover {
+    color: #0077b6;
+}
+
+/* Completed Task */
+.done {
+    text-decoration: line-through;
+    color: #777;
+}
